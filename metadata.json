@@ -1,0 +1,6 @@
+{
+  "name": "The Lab of Authority",
+  "description": "Engineering the next 20 years of global influence. Professional media agency specializing in PR, strategic branding, and high-level video intelligence broadcasts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

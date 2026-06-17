@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-yellow: #FFD700;
+  --color-brand-saffron: #F4A460;
+  --color-brand-black: #000000;
+  --color-brand-white: #FFFFFF;
+  --color-brand-canvas: #0A0A0A;
+  --color-brand-gray: #1A1A1A;
+  
+  @keyframes infinite-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+.animate-infinite-scroll {
+  animation: infinite-scroll 40s linear infinite;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-black text-brand-white font-sans antialiased selection:bg-brand-yellow selection:text-brand-black;
+  }
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-none;
+}
+
+.btn-primary {
+  @apply bg-brand-white text-brand-black font-display font-black px-10 py-4 rounded-none transition-all hover:bg-brand-yellow hover:scale-[1.02] active:scale-95 uppercase tracking-widest;
+}
+
+.btn-secondary {
+  @apply border-2 border-white text-white font-display font-black px-10 py-4 rounded-none transition-all hover:bg-white hover:text-brand-black uppercase tracking-widest;
+}
+
+.canvas-texture {
+  background-image: url("https://www.transparenttextures.com/patterns/canvas-fabric.png");
+}
+
+.section-padding {
+  @apply py-16 md:py-24 lg:py-28;
+}
+
+.container-custom {
+  @apply max-w-7xl mx-auto px-6 sm:px-10 lg:px-16;
+}
